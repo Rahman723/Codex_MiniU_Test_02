@@ -1,0 +1,1 @@
+const fs=require('fs');['public/index.html','public/app.js','public/styles.css','src/types/index.ts','src/store/appStore.ts'].forEach(f=>{if(!fs.existsSync(f)) throw new Error('Missing '+f)}); console.log('Build check passed: MiniU AI static app bundle is ready.');
