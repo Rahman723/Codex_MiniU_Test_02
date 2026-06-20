@@ -1,0 +1,1 @@
+{"name":"miniu-ai","version":"0.1.0","private":true,"scripts":{"dev":"node server.js","build":"node scripts/check.js","start":"node server.js"},"dependencies":{},"devDependencies":{}}
